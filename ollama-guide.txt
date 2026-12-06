@@ -1,0 +1,11 @@
+from command prompt - termial
+
+
+To download the model:
+ollama pull tinyllama
+
+To run the model for testing:
+ollama run tinyllama
+
+To delete the model:
+ollama rm tinyllama
